@@ -1,9 +1,4 @@
-<!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" href="assets/favicon.png">
 <title>Vrew 5.1.0 · 괄호 하나로 살아나는 AI 목소리 연기</title>
-<meta name="claude:search" content="Vrew 5.1.0 업데이트 라이브 강의안 슬라이드. 괄호 하나로 AI 목소리 연기를 살리는 기능과 시연 영상, 캡처, 복사할 수 있는 프롬프트 모음이 들어 있다. 파란 표지와 흰 내지의 발표 자료 형식.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -682,14 +677,53 @@ h3{font-weight:600}
 </section>
 
 <section class="slide" data-title="슈퍼 프로듀서 시작">
-  <div class="split" style="grid-template-columns:1fr 1.15fr">
+  <div class="split" style="grid-template-columns:1fr 1.6fr">
     <div class="txt">
       <p class="eyebrow"></p>
       <h2>아이디어만 주면,<br>영상은 AI가</h2>
-      <p class="copy">주제 · 길이 · 분위기를 적고 자료를 첨부해요.<br>입력창 아래에 남은 무료 크레딧이 보여요.</p>
-      <div class="pts"><div><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><h3>예상 크레딧이 더 정확하게</h3><p>만들기 전에 보여 주는 예산이 실제 사용량에 가까워졌어요</p></div></div><div><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></svg><div><h3>더 빨라질 예정</h3><p>생성 속도를 개선 중에 있어요</p></div></div></div>
+      <p class="copy">주제 · 길이 · 분위기를 적고 자료를 첨부해요.<br>입력창 오른쪽 아래에서 AI 모델도 고를 수 있어요.</p>
+      <div class="pts"><div><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><h3>예상 크레딧이 더 정확하게</h3><p>만들기 전에 보여 주는 예산이 실제 사용량에 가까워졌어요</p></div></div><div><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></svg><div><h3>더 빨라졌어요</h3><p>렌더링 속도 개선<br>GPT-6.3 Astra 추가</p></div></div></div>
     </div>
-    <div class="vis"><div class="shot" style="height:420px"><img src="assets/c-sp-input.jpg" alt="슈퍼 프로듀서 입력창"></div></div>
+    <div class="vis"><div class="shot" style="height:560px"><img src="assets/c-sp-model2.jpg" alt="슈퍼 프로듀서 입력창과 모델 선택 메뉴"></div></div>
+  </div>
+</section>
+
+<section class="slide" data-title="정보 영상, 코드로만">
+  <div class="split" style="grid-template-columns:600px auto;gap:70px">
+    <div class="txt">
+      <p class="eyebrow">Opus 5.5 vs GPT-6.3 Astra</p>
+      <h2>정보 영상,<br>코드로만</h2>
+      <p class="copy">"물 2리터, 꼭 마셔야 할까?"<br>AI 이미지 없이 그래프와 카운터로</p>
+      <div style="background:var(--white);border-radius:24px;padding:24px 30px;box-shadow:0 2px 14px rgba(18,48,90,.05);margin:4px 0 26px"><table style="border-collapse:collapse;width:100%"><tr><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px">모델</th><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px" style="padding:0 18px 12px">크레딧</th><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px">소요 시간</th></tr><tr style="border-top:1px solid #e8edf4"><td style="padding:16px 18px 16px 0"><b style="font-size:20px;color:var(--ink)">Claude Opus 5.5</b><br><span style="font-size:15px;color:var(--gray)">섭취기준 출처를 넣고 수치를 따져 줬어요</span></td><td style="padding:16px 18px;font-size:24px;font-weight:700;color:var(--ink);white-space:nowrap">1,130</td><td style="padding:16px 0 16px 18px;font-size:24px;font-weight:700;color:var(--ink);white-space:nowrap">15분</td></tr><tr style="border-top:1px solid #e8edf4"><td style="padding:16px 18px 16px 0"><b style="font-size:20px;color:var(--blue)">GPT-6.3 Astra</b><br><span style="font-size:15px;color:var(--gray)">예시 기준을 먼저 묻고 흐름을 매끄럽게</span></td><td style="padding:16px 18px;font-size:24px;font-weight:700;color:var(--blue);white-space:nowrap">652</td><td style="padding:16px 0 16px 18px;font-size:24px;font-weight:700;color:var(--blue);white-space:nowrap">7분</td></tr></table></div>
+      <div style="align-self:flex-start"><button class="prompt-btn" data-open="sp-cmp1"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></span><span class="tx"><b>두 모델에 넣은 프롬프트</b><small>자세히 보기 · 복사</small></span></button></div>
+    </div>
+    <div class="vis"><div style="display:flex;gap:34px"><div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div class="shot" style="height:660px;background:#000"><video controls preload="metadata" poster="assets/sp-opus-1-poster.jpg" src="assets/sp-opus-1.mp4"></video></div><span style="font-size:17px;color:var(--gray);font-weight:600">Claude Opus 5.5</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div class="shot" style="height:660px;background:#000"><video controls preload="metadata" poster="assets/sp-astra-1-poster.jpg" src="assets/sp-astra-1.mp4"></video></div><span style="font-size:17px;color:var(--gray);font-weight:600">GPT-6.3 Astra</span></div></div></div>
+  </div>
+</section>
+
+<section class="slide" data-title="페이퍼 컷아웃, 경제 설명">
+  <div class="split" style="grid-template-columns:600px auto;gap:70px">
+    <div class="txt">
+      <p class="eyebrow">Opus 5.5 vs GPT-6.3 Astra</p>
+      <h2>페이퍼 컷아웃,<br>경제 설명</h2>
+      <p class="copy">"금리가 오르면 왜 집값이 떨어질까?"<br>실사 사진을 오린 콜라주</p>
+      <div style="background:var(--white);border-radius:24px;padding:24px 30px;box-shadow:0 2px 14px rgba(18,48,90,.05);margin:4px 0 26px"><table style="border-collapse:collapse;width:100%"><tr><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px">모델</th><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px" style="padding:0 18px 12px">크레딧</th><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px">소요 시간</th></tr><tr style="border-top:1px solid #e8edf4"><td style="padding:16px 18px 16px 0"><b style="font-size:20px;color:var(--ink)">Claude Opus 5.5</b><br><span style="font-size:15px;color:var(--gray)">초당 12장으로 끊기는 스톱모션 느낌</span></td><td style="padding:16px 18px;font-size:24px;font-weight:700;color:var(--ink);white-space:nowrap">1,230</td><td style="padding:16px 0 16px 18px;font-size:24px;font-weight:700;color:var(--ink);white-space:nowrap">15분</td></tr><tr style="border-top:1px solid #e8edf4"><td style="padding:16px 18px 16px 0"><b style="font-size:20px;color:var(--blue)">GPT-6.3 Astra</b><br><span style="font-size:15px;color:var(--gray)">"1억 원, 3% → 4%" 예시를 스스로 넣었어요</span></td><td style="padding:16px 18px;font-size:24px;font-weight:700;color:var(--blue);white-space:nowrap">950</td><td style="padding:16px 0 16px 18px;font-size:24px;font-weight:700;color:var(--blue);white-space:nowrap">10분</td></tr></table></div>
+      <div style="align-self:flex-start"><button class="prompt-btn" data-open="sp-cmp2"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></span><span class="tx"><b>두 모델에 넣은 프롬프트</b><small>자세히 보기 · 복사</small></span></button></div>
+    </div>
+    <div class="vis"><div style="display:flex;gap:34px"><div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div class="shot" style="height:660px;background:#000"><video controls preload="metadata" poster="assets/sp-opus-2-poster.jpg" src="assets/sp-opus-2.mp4"></video></div><span style="font-size:17px;color:var(--gray);font-weight:600">Claude Opus 5.5</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div class="shot" style="height:660px;background:#000"><video controls preload="metadata" poster="assets/sp-astra-2-poster.jpg" src="assets/sp-astra-2.mp4"></video></div><span style="font-size:17px;color:var(--gray);font-weight:600">GPT-6.3 Astra</span></div></div></div>
+  </div>
+</section>
+
+<section class="slide" data-title="동화, 코드 애니메이션">
+  <div class="split" style="grid-template-columns:600px auto;gap:70px">
+    <div class="txt">
+      <p class="eyebrow">Opus 5.5 vs GPT-6.3 Astra</p>
+      <h2>동화,<br>코드 애니메이션</h2>
+      <p class="copy">「달을 따고 싶은 아기 고양이」<br>도형 일러스트와 코드 움직임</p>
+      <div style="background:var(--white);border-radius:24px;padding:24px 30px;box-shadow:0 2px 14px rgba(18,48,90,.05);margin:4px 0 26px"><table style="border-collapse:collapse;width:100%"><tr><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px">모델</th><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px" style="padding:0 18px 12px">크레딧</th><th style="text-align:left;font-size:17px;color:var(--gray);font-weight:600;padding:0 0 12px">소요 시간</th></tr><tr style="border-top:1px solid #e8edf4"><td style="padding:16px 18px 16px 0"><b style="font-size:20px;color:var(--ink)">Claude Opus 5.5</b><br><span style="font-size:15px;color:var(--gray)">단순한 도형 그대로, 말랑한 점프</span></td><td style="padding:16px 18px;font-size:24px;font-weight:700;color:var(--ink);white-space:nowrap">1,150</td><td style="padding:16px 0 16px 18px;font-size:24px;font-weight:700;color:var(--ink);white-space:nowrap">14분</td></tr><tr style="border-top:1px solid #e8edf4"><td style="padding:16px 18px 16px 0"><b style="font-size:20px;color:var(--blue)">GPT-6.3 Astra</b><br><span style="font-size:15px;color:var(--gray)">그림이 더 풍부하고 정확히 30초</span></td><td style="padding:16px 18px;font-size:24px;font-weight:700;color:var(--blue);white-space:nowrap">892</td><td style="padding:16px 0 16px 18px;font-size:24px;font-weight:700;color:var(--blue);white-space:nowrap">9분</td></tr></table></div>
+      <div style="align-self:flex-start"><button class="prompt-btn" data-open="sp-cmp3"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></span><span class="tx"><b>두 모델에 넣은 프롬프트</b><small>자세히 보기 · 복사</small></span></button></div>
+    </div>
+    <div class="vis"><div style="display:flex;gap:34px"><div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div class="shot" style="height:660px;background:#000"><video controls preload="metadata" poster="assets/sp-opus-3-poster.jpg" src="assets/sp-opus-3.mp4"></video></div><span style="font-size:17px;color:var(--gray);font-weight:600">Claude Opus 5.5</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div class="shot" style="height:660px;background:#000"><video controls preload="metadata" poster="assets/sp-astra-3-poster.jpg" src="assets/sp-astra-3.mp4"></video></div><span style="font-size:17px;color:var(--gray);font-weight:600">GPT-6.3 Astra</span></div></div></div>
   </div>
 </section>
 
@@ -844,12 +878,29 @@ h3{font-weight:600}
 <pre data-key="sheet4" data-group="AI 목소리 연기" data-title="배경 시트" data-where="이미지 생성" data-model="GPT Image 2.5 Sunburst">조선 시대 한양, 한지에 손으로 그린 수채화 일러스트, 종이 결, 번진 먹선, 물감 얼룩. 남색과 먹색, 따뜻한 등잔빛. 사진·3D 효과·현대 물건·글자·워터마크 없이. 조선 시대 한양 윤 대감 댁 배경 시트. 한옥 뒤뜰의 우물, 어두운 사랑방 나무 복도, 철제 고리가 달린 곳간 문, 곳간 밑 어두운 지하 계단을 2×2로 보여 줘. 같은 집에 속한 네 장소로, 목재와 지붕 색감과 시점을 맞춰 줘. 인물 없이 달빛·등잔빛으로만.</pre>
 <pre data-key="sheet5" data-group="AI 목소리 연기" data-title="소품 시트" data-where="이미지 생성" data-model="GPT Image 2.5 Sunburst">조선 시대 한양, 한지에 손으로 그린 수채화 일러스트, 종이 결, 번진 먹선, 물감 얼룩. 남색과 먹색, 따뜻한 등잔빛. 사진·3D 효과·현대 물건·글자·워터마크 없이. 곳간 쇠 열쇠, 가장자리가 타다 남은 한지 쪽지, 바닥 널판에 달린 쇠고리, 청동 기름 등잔을 2×2로 그린 조선 시대 소품 시트. 소품별 윤곽과 재질이 뚜렷하도록 정면 가까이, 전체가 보이게. 밝고 단순한 한지 배경. 쪽지에 읽히는 글자는 쓰지 말아 줘.</pre>
 <pre data-key="ttvimg" data-group="AI 목소리 연기" data-title="이미지 프롬프트" data-where="텍스트로 비디오 만들기 › 비디오 꾸미기 › 이미지 프롬프트" data-model="GPT Image 2.5 Sunburst">조선 시대 한양 윤 대감 댁 야담. 한지 위 수채화, 번진 먹선과 물감 얼룩, 종이 결. 밤 장면의 남색·먹색 그림자와 작은 주황 등잔불, 차가운 달빛. 참고 시트 5장을 따라 연이는 땋아 올린 머리와 연분홍 저고리·남색 치마, 윤 대감은 흰 수염·검은 갓·짙은 회색 도포, 첫째 며느리는 헝클어진 머리와 때 묻은 흰 소복을 계속 유지해. 윤 대감 댁의 공간 구조와 열쇠·종이·쇠고리·등잔도 시트와 같게 그려. 대본에 맞춰 인물, 공간, 소품 클로즈업을 번갈아 쓰고 글자·사진·3D 효과 없이 16:9로 구성해.</pre>
-<pre data-key="ttvagent" data-group="AI 목소리 연기" data-title="에이전트 편집 요청" data-where="편집기 › Vrew 에이전트">현재 프로젝트의 대본, 연기 지시, 영상·이미지의 순서와 위치는 그대로 두고, 오디오만 손봐 줘.
-- 목소리: 내레이션과 등장인물 대사를 화자별로 구분해서, 인물마다 성별·나이·분위기에 맞고 한국어 연기 지시를 지원하는 서로 다른 목소리로 바꿔 줘. 같은 인물은 끝까지 같은 목소리로 쓰고, 괄호 속 연기 지시는 읽지 말고 연기에만 반영해 줘.
-- 효과음: 장면 분위기와 대사에 맞는 효과음을 알아서 골라 작게 넣어 줘.
-- 배경음악: 이야기 흐름(긴장 → 단서 → 고조 → 반전 → 여운)에 맞게 곡을 배치하고 바꿔 줘. 대사가 들릴 때는 음악을 낮춰 줘.
-- 마지막 줄 뒤에는 3초 정적을 두고, 자막은 넣지 마.
-새 이미지나 영상은 만들지 마. 끝나면 인물별 목소리 이름과 바꾼 클립 수를 알려 줘.</pre>
+<pre data-key="ttvagent" data-group="AI 목소리 연기" data-title="에이전트 편집 요청" data-where="편집기 › Vrew 에이전트">현재 프로젝트의 대본, 연기 지시, 영상과 이미지의 순서 및 위치를 유지해 줘. 먼저 대사와 내레이션에 화자별로 서로 다른 한국어 목소리 4개를 적용해 줘. 내레이션은 차분한 중저음 남성, 연이는 맑고 떨림을 표현할 수 있는 젊은 여성, 윤 대감은 낮고 느린 중장년 남성, 첫째 며느리는 긴장되고 거친 숨을 표현할 수 있는 여성으로 골라 줘. 세 인물은 한국어 연기 지시를 지원하는 목소리를 우선하고, 같은 인물은 끝까지 같은 목소리를 써. 한 대사가 클립 여러 개로 나뉘었으면 모두 같은 화자로 바꿔 줘. 괄호는 연기 지시로만 살리고 읽지 마. 아래 12개 대사를 화자에게 배정하고 나머지는 내레이션으로 유지해 줘.
+
+[연이]
+(떨리는 목소리로 속삭이며) "아버님… 곳간에서 누가 울고 있어요."
+(공손하게, 하지만 눈치를 살피며) "예, 아버님. 명심하겠습니다."
+(숨을 삼키며 혼잣말로) "이건… 첫째 형님 글씨야."
+(애써 태연한 척, 살짝 떨면서) "목이 말라서요… 물 한 잔 뜨러 가던 길이었습니다."
+(놀라서 말을 더듬으며) "혀, 형님…? 분명 돌아가셨다고…"
+
+[윤 대감]
+(차갑고 단호하게) "듣지 마라. 저건 사람이 우는 소리가 아니다."
+(낮고 느리게, 한 마디씩 힘주어) "해 지면 뒤뜰에 가지 마라. 곳간 열쇠는 묻지 마라. 그리고… 밤에 무슨 소리를 듣든, 못 들은 척해라."
+(등 뒤에서 나지막이, 웃음기를 섞어) "아가. 이 밤에 어딜 가느냐."
+(한참 말이 없다가, 부드럽지만 서늘하게) "그래? 그럼 물만 뜨고 오너라. 곳간 옆 우물은… 물맛이 쓰니까."
+
+[첫째 며느리]
+(갈라진 목소리로 간절하게) "연아… 드디어 왔구나."
+(다급하게 속삭이며) "쉿, 소리 내지 마라. 이 집 사람들은 우리가 죽기를 기다리는 게 아니야."
+(공포에 질려 떨면서) "우리가 그것이 되기를 기다리는 거야."
+
+정지 이미지에는 부드러운 확대나 이동을 하나씩 적용해 줘. 오프닝 흐느낌, 겨울바람, 촛불, 종이 바스락, 문지방, 바닥에 떨어지는 열쇠, 곳간 문, 지하 계단 발소리, 반전 직전 심장 박동을 해당 대사에 맞춰 작게 넣어 줘. 배경음악은 오프닝~금기 국악풍 긴장감, 단서 발견 잔잔한 불안, 윤 대감 등장~곳간 점점 고조, 반전~엔딩 여운의 순서로 편집해 줘. 대사가 들릴 때 음악을 낮추고 마지막 줄 뒤에는 3초 정적을 둬. 전체 음량은 -16 LUFS 안팎으로 맞추고 자막은 넣지 마. 새 이미지나 영상을 다시 생성하지 마.
+
+마지막에 배역마다 적용한 목소리 이름과 목소리를 바꾼 클립 수를 알려 줘.</pre>
 <pre data-key="agent" data-group="AI 목소리 연기" data-title="에이전트 프롬프트 전체" data-where="Vrew 에이전트로 시작하기">조선 시대 야담 유튜브 채널 스타일의 롱폼 영상 1화를 만들어 줘. 16:9, 약 3분.
 영상은 코드로 그리지 말고 브루의 AI 목소리, AI 이미지, AI 비디오, 효과음, 배경음악 기능으로 만들어 줘.
 바로 생성하지 말고 먼저 [장면 표]를 보여 줘. 내가 확인한 뒤에 생성해.
@@ -952,7 +1003,7 @@ h3{font-weight:600}
 
 오늘 밤 어디선가 문 여는 소리가 들리거든… 부디, 못 들은 척하십시오.
 
-[추가 요청]
+[이번 RC 데모 추가 요청]
 - 이미지 모델은 GPT Image 2.5 Sunburst Low, 영상 모델은 Seedance 2.0 Mini로 고정해 줘.
 - 장면을 그리기 전에 같은 한지 수채화 톤의 참고 시트 5장을 각각 먼저 만들어 줘. 위에 적힌 캐릭터 3장에 배경 시트 1장(윤 대감 댁의 뒤뜰, 사랑방 복도, 곳간 문과 지하 계단)과 주요 소품 모음 시트 1장(곳간 열쇠, 타다 남은 종이, 바닥의 쇠고리, 등잔)을 추가해 줘. 시트는 장면 30장과 별개야.
 - 이후 장면마다 나오는 인물, 공간, 소품의 시트를 참고해서 외모, 색감, 배치를 이어 줘. 훅은 위의 참고 이미지 방식으로 5컷을 생성해 줘.</pre>
@@ -988,7 +1039,49 @@ h3{font-weight:600}
 - 첫 3초 자막: "근정전 지붕이 휜 진짜 이유"
 - 핵심 단어(착시·빗물·햇빛)는 자막에서 크게 강조
 - 배경음악: 가벼운 국악풍 비트</pre>
-<pre data-key="case-promo" data-group="슈퍼 프로듀서" data-title="홍보 영상 프롬프트" data-where="슈퍼 프로듀서" data-kind="이미지 첨부">이 이미지를 활용해서 30초 길이의 세련된 광고 영상을 만들어주세요.</pre>
+<pre data-key="case-promo" data-group="슈퍼 프로듀서" data-title="홍보 영상 프롬프트" data-where="슈퍼 프로듀서">이 이미지를 활용해서 30초 길이의 세련된 광고 영상을 만들어주세요.</pre>
+<pre data-key="sp-cmp1" data-group="슈퍼 프로듀서" data-title="모델 비교 · 코드 정보 영상" data-where="슈퍼 프로듀서 · Opus 5.5 / GPT-6.3 Astra">세로(9:16) 30초 한국어 정보 전달 영상을 만들어 줘.
+
+[주제] "하루 물 2리터, 꼭 마셔야 할까?"
+1. (0~5초) 질문 제목: "물 2리터, 진짜 다 마셔야 할까?"
+2. (5~15초) 하루 필요한 수분 약 2리터 중 절반 가까이는 음식에서 채워진다는 내용을 막대그래프로 보여 줌
+3. (15~25초) 마시는 물만 따지면 1~1.5리터 정도라는 내용을 숫자가 올라가는 카운터로 보여 줌
+4. (25~30초) 마무리: "목마를 때 마시면 충분해요"
+
+[제작 조건]
+- AI 이미지·AI 영상·스톡 영상은 쓰지 말고 도형·글자·그래프·아이콘을 코드로 그려 움직이는 모션그래픽으로만 만들어 줘
+- 배경 남색, 강조색 하늘색 한 가지, 글꼴은 굵은 고딕
+- 차분한 여성 내레이션, 화면 아래 큰 자막
+- 가벼운 전자음 배경음악
+- 정확히 30초 안팎으로 맞춰 줘</pre>
+<pre data-key="sp-cmp2" data-group="슈퍼 프로듀서" data-title="모델 비교 · 페이퍼 컷아웃 경제" data-where="슈퍼 프로듀서 · Opus 5.5 / GPT-6.3 Astra">세로(9:16) 30초 한국어 경제 설명 영상을 만들어 줘.
+
+[주제] "금리가 오르면 왜 집값이 떨어질까?"
+1. (0~5초) 질문 제목과 함께 집 사진 컷아웃이 화면에 툭 놓임
+2. (5~15초) 금리 화살표가 올라가고, 은행 사진 컷아웃에서 이자 고지서가 커짐 → "대출 이자가 늘어나요"
+3. (15~25초) 집을 사려는 사람 사진 컷아웃들이 하나씩 빠져나감 → "사려는 사람이 줄어요"
+4. (25~30초) 집값 그래프가 내려가며 마무리: "그래서 집값이 내려가기 쉬워요"
+
+[제작 조건]
+- 스타일: 실제 사진을 가위로 오려 낸 듯한 페이퍼 컷아웃 콜라주. 흰 테두리와 살짝 그림자가 있고, 크라프트지 질감 배경 위에서 종이 조각들이 툭툭 끊기듯 움직이게
+- 사람·집·은행·돈은 실사 느낌, 화살표·그래프는 종이를 오린 느낌
+- 또렷한 남성 내레이션, 화면 아래 큰 자막
+- 경쾌한 어쿠스틱 배경음악
+- 정확히 30초 안팎으로 맞춰 줘</pre>
+<pre data-key="sp-cmp3" data-group="슈퍼 프로듀서" data-title="모델 비교 · 코드 애니 동화" data-where="슈퍼 프로듀서 · Opus 5.5 / GPT-6.3 Astra">세로(9:16) 30초 한국어 동화 영상을 만들어 줘.
+
+[줄거리] 「달을 따고 싶은 아기 고양이」
+1. (0~7초) 밤 언덕 위 아기 고양이가 동그란 달을 올려다봄
+2. (7~15초) 고양이가 폴짝폴짝 뛰어 보지만 닿지 않음
+3. (15~23초) 연못에 비친 달을 발견하고 살금살금 다가가 앞발을 뻗음
+4. (23~30초) 물결에 달이 흔들리고, 고양이가 웃으며 달 옆에 누워 잠듦. "달은 늘 네 곁에 있단다."
+
+[제작 조건]
+- AI 영상은 쓰지 말고, 고양이·달·언덕·물결을 단순한 도형 일러스트로 그리고 움직임(점프, 꼬리 흔들기, 눈 깜빡임, 물결 퍼짐, 별 반짝임)은 코드 애니메이션으로 구현해 줘
+- 파스텔 톤 남보라 밤하늘, 노란 달, 부드러운 둥근 선
+- 다정한 여성 동화 내레이션, 화면 아래 자막
+- 오르골 배경음악
+- 정확히 30초 안팎으로 맞춰 줘</pre>
 <pre data-key="real" data-group="신규 비디오 모델" data-title="실사 비교 프롬프트" data-where="비디오 생성 · 8초 · 4:3">1988년 한국 TV 생방송 홈쇼핑 광고, 8초, 4:3 화면, 방송용 비디오테이프 질감. 하드컷 한 번으로 이어지는 두 장면. 한국어 대사.
 세트
 파스텔 분홍 타일 벽, 꽃무늬 커튼, 나무 조리대가 있는 밝은 스튜디오 주방. 조리대 위에 크롬 손잡이와 크고 둥근 버튼 하나가 달린 파스텔 분홍색 전기밥솥이 놓여 있다.
@@ -1312,6 +1405,54 @@ h3{font-weight:600}
   });
   window.addEventListener('hashchange', () => show((parseInt(location.hash.slice(1)) || 1) - 1, false));
   show(current, false); fit();
+})();
+</script>
+<style>
+.vbig-btn{position:absolute;top:12px;right:12px;z-index:5;border:0;border-radius:10px;padding:8px 12px;background:#0b1a2bcc;color:#fff;font:600 15px/1 Pretendard,sans-serif;cursor:pointer;opacity:.85}
+.vbig-btn:hover{opacity:1}
+@media print{.vbig-btn{display:none!important}}
+.vbig{position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;align-items:center;justify-content:center}
+.vbig video{width:100%;height:100%;object-fit:contain;background:#000}
+.vbig .vbig-close{position:absolute;top:16px;right:16px;border:0;border-radius:12px;padding:10px 14px;background:#ffffff26;color:#fff;font:600 16px/1 Pretendard,sans-serif;cursor:pointer}
+.vbig .vbig-hint{position:absolute;left:50%;bottom:70px;transform:translateX(-50%);color:#fff;background:#0009;border-radius:10px;padding:8px 14px;font:500 15px/1 Pretendard,sans-serif;opacity:0;transition:opacity .4s;pointer-events:none}
+.vbig .vbig-hint.on{opacity:1}
+</style>
+<script>/* videoBig: 영상 크게 보기(페이지 안 전체 화면) · 스페이스=재생/멈춤 · ←/→=5초 · Esc=슬라이드로 */
+(function(){
+  var box=null,vid=null,mark=null,hintT=0,closedAt=0,present=false,restore=false,toast=null;
+  function hint(t){if(!box)return;var h=box.querySelector('.vbig-hint');h.textContent=t;h.classList.add('on');clearTimeout(hintT);hintT=setTimeout(function(){h.classList.remove('on')},1200);}
+  function open(v){if(box)return;vid=v;mark=document.createComment('vbig');v.parentNode.insertBefore(mark,v);
+    box=document.createElement('div');box.className='vbig';box.innerHTML='<button class="vbig-close" type="button">✕ 닫기 (Esc)</button><div class="vbig-hint"></div>';
+    document.body.appendChild(box);box.insertBefore(v,box.firstChild);box.querySelector('.vbig-close').onclick=close;
+    hint('스페이스 재생/멈춤 · ←/→ 5초 이동 · Esc 닫기');}
+  function close(){if(!box)return;closedAt=Date.now();var playing=!vid.paused;mark.parentNode.insertBefore(vid,mark);mark.remove();box.remove();box=null;if(playing)vid.play().catch(function(){});vid=null;}
+  function setup(){
+    document.querySelectorAll('.slide .shot > video').forEach(function(v){
+      v.setAttribute('controlsList','nofullscreen');v.disablePictureInPicture=true;
+      var b=document.createElement('button');b.type='button';b.className='vbig-btn';b.textContent='⛶ 크게 보기';
+      b.addEventListener('click',function(e){e.stopPropagation();open(v);});v.parentNode.appendChild(b);
+      v.addEventListener('dblclick',function(e){e.preventDefault();if(!box)open(v);else close();});
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+  function showToast(on){if(on&&!toast){toast=document.createElement('div');toast.textContent='아무 키나 누르면 발표 모드로 돌아가요';toast.style.cssText='position:fixed;left:50%;top:18px;transform:translateX(-50%);z-index:2147483001;background:#0b1a2be6;color:#fff;border-radius:12px;padding:10px 16px;font:600 16px/1 Pretendard,sans-serif';document.body.appendChild(toast);}else if(!on&&toast){toast.remove();toast=null;}}
+  function back(e){if(!restore)return;restore=false;showToast(false);document.documentElement.requestFullscreen().catch(function(){});if(e){e.preventDefault();e.stopImmediatePropagation();}}
+  window.addEventListener('pointerdown',function(e){if(restore&&!e.target.closest('video,.vbig-btn'))back();},true);
+  window.addEventListener('keydown',function(e){if(restore&&e.key!=='Escape')return back(e);if(!box){if(e.key==='Escape'&&Date.now()-closedAt<1500){e.preventDefault();e.stopImmediatePropagation();}return;}var k=e.key,v=vid;
+    if(k===' '||k==='Spacebar'||k==='k'){if(v.paused){v.play();hint('▶ 재생');}else{v.pause();hint('❚❚ 멈춤');}}
+    else if(k==='ArrowRight'){v.currentTime=Math.min(v.duration||1e9,v.currentTime+5);hint('5초 앞으로 ▶▶');}
+    else if(k==='ArrowLeft'){v.currentTime=Math.max(0,v.currentTime-5);hint('◀◀ 5초 뒤로');}
+    else if(k==='Escape'){close();}
+    else if(['PageDown','PageUp','Home','End','ArrowUp','ArrowDown'].indexOf(k)<0)return;
+    e.preventDefault();e.stopImmediatePropagation();},true);
+  /* 발표 모드(전체 화면)에서 Esc를 페이지가 받도록: 짧게 누르면 영상만 닫히고, 길게 누르면 브라우저 전체 화면이 풀려요 */
+  document.addEventListener('fullscreenchange',function(){var fe=document.fullscreenElement;
+    try{if(fe&&navigator.keyboard&&navigator.keyboard.lock)navigator.keyboard.lock(['Escape']).catch(function(){});else if(!fe&&navigator.keyboard&&navigator.keyboard.unlock)navigator.keyboard.unlock();}catch(e){}
+    if(fe===document.documentElement){present=true;restore=false;showToast(false);return;}
+    if(!fe&&present&&(box||Date.now()-closedAt<1500)){ /* 영상 크게 보기에서 Esc로 브라우저 전체 화면이 풀린 경우: 발표 화면은 유지하고 다음 키로 다시 전체 화면 */
+      if(box)close();document.body.classList.add('fullscreen');restore=true;showToast(true);window.dispatchEvent(new Event('resize'));return;}
+    if(!fe){present=false;restore=false;showToast(false);}
+  });
 })();
 </script>
 <style>
